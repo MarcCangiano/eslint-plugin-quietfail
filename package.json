@@ -1,0 +1,17 @@
+{
+  "name": "eslint-plugin-quietfail",
+  "version": "0.1.0",
+  "description": "ESLint rules for JavaScript that fails without telling anyone: swallowed rejections, empty catches, and fetch responses nobody checked.",
+  "main": "lib/index.js",
+  "files": ["lib", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "vitest run"
+  },
+  "keywords": ["eslint", "eslintplugin", "eslint-plugin", "fetch", "promises", "error-handling", "reliability"],
+  "license": "MIT",
+  "author": "Marc Cangiano <me@marccangiano.com>",
+  "peerDependencies": { "eslint": ">=9.0.0" },
+  "devDependencies": { "eslint": "^9.17.0", "vitest": "^2.1.0" },
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/MarcCangiano/eslint-plugin-quietfail.git" }
+}
